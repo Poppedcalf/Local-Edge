@@ -1,0 +1,130 @@
+<!--meta {
+  "path": "contact/",
+  "title": "Contact Local Edge | Request an enquiry audit or a free snapshot",
+  "description": "Request a free snapshot or an enquiry and booking audit, or ask about websites, listings, outreach and group sales. WhatsApp, phone or email Local Edge in Kariba.",
+  "nav": "contact",
+  "crumbs": [["Contact", "contact/"]],
+  "og": "assets/og/og-home.jpg"
+} -->
+<section class="page-hero" aria-labelledby="page-title">
+  <img class="topo" src="{{R}}assets/img/topo-ink.svg" alt="" width="1400" height="760" decoding="async">
+  <div class="container">
+    {{crumbs}}
+    <p class="label"><span class="dot"></span>Contact</p>
+    <h1 id="page-title">Tell us what you'd like to <em class="mark">improve.</em></h1>
+    <p class="lead">Ask for a free snapshot, request an enquiry audit or ask about any service. Only your name and a way to reach you are required.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="form-title">
+  <div class="container contact-grid">
+    <div>
+      <h2 id="form-title" class="h2-sm" style="margin-bottom:22px">Send a request</h2>
+      <form class="form" id="enquiry" data-form="enquiry" data-subject="Website enquiry (Local Edge)" novalidate>
+        <div class="form-intro">
+          <p><strong>How sending works today.</strong> This form is not connected to an inbox yet. When you press Send, your request is written out for WhatsApp or email and you send it yourself. Nothing is stored on this website.</p>
+          <p>Please don't include passwords, ID numbers or payment details. <a class="text-link" href="{{R}}privacy/">How your details are handled</a>.</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>What would you like? <span class="opt">(choose one)</span></legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="offer" value="snapshot" data-text="Free snapshot" checked><span><strong>Free snapshot</strong><small>One page: three things that may be costing you enquiries.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="audit" data-text="Enquiry and booking audit"><span><strong>Enquiry &amp; booking audit</strong><small>The full audit, with a fixed fee quoted first.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="presence" data-text="Digital presence and listings"><span><strong>Digital presence &amp; listings</strong><small>Google, booking sites, WhatsApp Business, social pages.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="website" data-text="Website development"><span><strong>Website development</strong><small>Packages from {{price:starter}}.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="outreach" data-text="Lead generation and outreach"><span><strong>Lead generation &amp; outreach</strong><small>Prospect research and respectful outreach.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="groups" data-text="Groups, conferences and opportunities"><span><strong>Groups, conferences &amp; opportunities</strong><small>Group offers and conference sales.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="growth" data-text="Ongoing growth and support"><span><strong>Ongoing growth &amp; support</strong><small>Care plans from {{retainer:care}}/month.</small></span></label>
+            <label class="choice"><input type="radio" name="offer" value="unsure" data-text="Not sure yet"><span><strong>Not sure yet</strong><small>Tell us the problem; we'll suggest a starting point.</small></span></label>
+          </div>
+        </fieldset>
+
+        <div class="form-grid form-grid--2">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required data-msg="Please tell us your name.">
+            <p class="err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-business">Business name <span class="opt">(optional)</span></label>
+            <input id="f-business" name="business" type="text" autocomplete="organization">
+            <p class="err" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="form-grid form-grid--2">
+          <div class="field">
+            <label for="f-type">Type of business <span class="opt">(optional)</span></label>
+            <select id="f-type" name="type">
+              <option value="">Choose one</option>
+              <option>Lodge or hotel</option>
+              <option>Houseboat</option>
+              <option>Tour or activity operator</option>
+              <option>Guesthouse or self-catering</option>
+              <option>Conference or events venue</option>
+              <option>Restaurant or bar</option>
+              <option>Other local business</option>
+            </select>
+            <p class="err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-link">Website, Google listing or social page <span class="opt">(optional)</span></label>
+            <input id="f-link" name="link" type="text" inputmode="url" autocomplete="url" data-rule="url" data-msg="Please check the web address, for example yourbusiness.com.">
+            <p class="err" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-contact">WhatsApp, phone number or email</label>
+          <p class="hint" id="f-contact-hint">So we can reply. Include the country code for WhatsApp, for example +263.</p>
+          <input id="f-contact" name="contact" type="text" autocomplete="tel" required data-rule="contact" aria-describedby="f-contact-hint" data-msg="Please enter a phone number with at least 7 digits, or an email address.">
+          <p class="err" aria-live="polite"></p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Best way to reply <span class="opt">(optional)</span></legend>
+          <div class="seg">
+            <label><input type="radio" name="method" value="WhatsApp"><span>WhatsApp</span></label>
+            <label><input type="radio" name="method" value="Phone call"><span>Phone call</span></label>
+            <label><input type="radio" name="method" value="Email"><span>Email</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="f-message">What would you like to improve? <span class="opt">(optional)</span></label>
+          <textarea id="f-message" name="message" rows="5"></textarea>
+          <p class="err" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label class="consent"><input type="checkbox" name="consent" value="yes" required data-label="Consent to be contacted" data-msg="Please tick this box so we can reply."><span>I agree that Local Edge may contact me about this request.</span></label>
+          <p class="err" aria-live="polite"></p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+
+        <button class="btn btn--block" type="submit">Prepare my request <svg class="i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+        <noscript><p class="note">This form needs JavaScript. Please WhatsApp <a class="text-link" href="tel:{{TEL}}">{{PHONE}}</a> or email <a class="text-link" href="mailto:{{EMAIL}}">{{EMAIL}}</a>.</p></noscript>
+      </form>
+    </div>
+
+    <aside class="stack" aria-labelledby="direct-title">
+      <h2 id="direct-title" class="h2-sm">Or contact us directly</h2>
+      <div>
+        <a class="contact-card" href="{{wa:Hello Local Edge, I would like to talk about my business.}}" target="_blank" rel="noopener"><span class="label">WhatsApp</span><strong>{{PHONE}}</strong><span class="small muted">Usually the quickest way to reach us.</span></a>
+        <a class="contact-card" href="tel:{{TEL}}"><span class="label">Phone</span><strong>{{PHONE}}</strong></a>
+        <a class="contact-card" href="mailto:{{EMAIL}}"><span class="label">Email</span><strong>{{EMAIL}}</strong></a>
+        <div class="contact-card"><span class="label">Location</span><strong>Kariba, Zimbabwe</strong><span class="small muted">Meetings in person by arrangement; elsewhere in Zimbabwe by phone, WhatsApp and email.</span></div>
+      </div>
+      <div class="panel" style="background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px;margin-top:28px">
+        <p class="label label--gold">What happens next</p>
+        <ol class="steps" role="list" style="margin-top:8px">
+          <li class="step" style="grid-template-columns:40px 1fr;padding:16px 0"><span class="step-n" style="font-size:1.8rem">1</span><div><p>We read your request and reply by the method you chose.</p></div></li>
+          <li class="step" style="grid-template-columns:40px 1fr;padding:16px 0"><span class="step-n" style="font-size:1.8rem">2</span><div><p>For a snapshot, we review your public presence and send one page of findings.</p></div></li>
+          <li class="step" style="grid-template-columns:40px 1fr;padding:16px 0"><span class="step-n" style="font-size:1.8rem">3</span><div><p>For paid work, you receive a written scope and quote before anything starts.</p></div></li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+</section>

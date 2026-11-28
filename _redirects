@@ -1,0 +1,20 @@
+# Cloudflare static-assets redirects: old Local Edge addresses -> new pages (301 = permanent).
+/services.html                          /services/                                      301
+/work.html                              /work/                                          301
+/insights.html                          /insights/                                      301
+/journey.html                           /about/                                         301
+/journey                                /about/                                         301
+/standard.html                          /about/#standard                                301
+/standard                               /about/#standard                                301
+/contact.html                           /contact/                                       301
+/demo.html                              /contact/?offer=snapshot                        301
+/demo                                   /contact/?offer=snapshot                        301
+/insight-lodge-website-questions.html   /insights/does-your-lodge-need-a-website/       301
+/insight-lodge-website-questions        /insights/does-your-lodge-need-a-website/       301
+/insight-enquiry-improvements.html      /insights/make-enquiring-easier/                301
+/insight-enquiry-improvements           /insights/make-enquiring-easier/                301
+/insight-whatsapp-social-website.html   /insights/whatsapp-social-media-or-website/     301
+/insight-whatsapp-social-website        /insights/whatsapp-social-media-or-website/     301
+/insight-php-security.html              /insights/php-security-update-2026/             301
+/insight-php-security                   /insights/php-security-update-2026/             301
+/index.html                             /                                               301

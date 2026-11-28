@@ -1,0 +1,7 @@
+# Files that must never be uploaded as public website assets (Cloudflare Workers static assets).
+_build
+*.md
+.git
+.github
+.gitignore
+.assetsignore
