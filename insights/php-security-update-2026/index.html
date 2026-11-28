@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Critical PHP vulnerabilities: what small business website owners should know | Local Edge</title>
+<meta name="description" content="Two critical PHP vulnerabilities triggered an urgent patching effort in October 2026. What small business website owners should ask their hosting provider.">
+<link rel="canonical" href="https://local-edge.localedge.workers.dev/insights/php-security-update-2026/">
+<meta name="theme-color" content="#F5F1E8">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Local Edge">
+<meta property="og:locale" content="en_ZW">
+<meta property="og:title" content="Critical PHP vulnerabilities: what small business website owners should know | Local Edge">
+<meta property="og:description" content="Two critical PHP vulnerabilities triggered an urgent patching effort in October 2026. What small business website owners should ask their hosting provider.">
+<meta property="og:url" content="https://local-edge.localedge.workers.dev/insights/php-security-update-2026/">
+<meta property="og:image" content="https://local-edge.localedge.workers.dev/assets/og/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Local Edge, customer growth for Kariba hospitality">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0d360d1e">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://local-edge.localedge.workers.dev/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://local-edge.localedge.workers.dev/insights/"},{"@type":"ListItem","position":3,"name":"PHP security update, October 2026","item":"https://local-edge.localedge.workers.dev/insights/php-security-update-2026/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Critical PHP vulnerabilities: what small business website owners should know","datePublished":"2026-10-24","dateModified":"2026-10-24","author":{"@type":"Person","name":"Amazing Tembo"},"publisher":{"@type":"Organization","name":"Local Edge"},"mainEntityOfPage":"https://local-edge.localedge.workers.dev/insights/php-security-update-2026/"}</script>
+</head>
+<body class="">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5h2.6l1.5 4-2 1.3a12 12 0 0 0 6.5 6.5l1.3-2 4 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="../../" aria-label="Local Edge, home"><img src="../../assets/img/logo-horizontal.png" alt="Local Edge" width="110" height="24"></a>
+    <nav aria-label="Main"><ul class="nav-links" role="list"><li><a href="../../hospitality/">Hospitality</a></li><li><a href="../../services/">Services</a></li><li><a href="../../work/">Work</a></li><li><a href="../../insights/" aria-current="page">Insights</a></li><li><a href="../../about/">About</a></li></ul></nav>
+    <div class="nav-actions">
+      <a class="nav-wa" href="https://wa.me/263784871124?text=Hello%20Local%20Edge%2C%20I%20have%20a%20question%20about%20" target="_blank" rel="noopener" aria-label="WhatsApp Local Edge"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+      <a class="btn btn--sm" href="../../contact/?offer=audit#enquiry">Request an audit</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-sheet"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="menu-label">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-sheet" id="menu-sheet" aria-label="Menu">
+    <ul role="list"><li><a href="../../hospitality/">Hospitality<span>01</span></a></li><li><a href="../../services/">Services<span>02</span></a></li><li><a href="../../work/">Work<span>03</span></a></li><li><a href="../../insights/">Insights<span>04</span></a></li><li><a href="../../about/">About<span>05</span></a></li><li><a href="../../contact/">Contact<span>06</span></a></li></ul>
+    <div class="sheet-actions">
+      <a class="btn btn--block" href="../../contact/?offer=audit#enquiry">Request an enquiry audit</a>
+      <a class="btn btn--ghost btn--block" href="../../contact/?offer=snapshot#enquiry">Get a free snapshot</a>
+    </div>
+    <p class="sheet-contact">Kariba, Zimbabwe · <a class="text-link" href="tel:+263784871124">+263 78 487 1124</a> · <a class="text-link" href="mailto:atlocaledge@gmail.com">atlocaledge@gmail.com</a></p>
+  </div>
+</header>
+<main id="main">
+<div class="reading-bar" aria-hidden="true"></div>
+<header class="article-head">
+  <div class="container--narrow">
+    <nav aria-label="Breadcrumb"><ol class="crumbs" role="list"><li><a href="../../">Home</a></li><li><a href="../../insights/">Insights</a></li><li aria-current="page">PHP security update, October 2026</li></ol></nav>
+    <p class="label"><span class="dot"></span>Digital safety · Archive</p>
+    <h1>Critical PHP vulnerabilities: what small business website owners should know</h1>
+    <p class="lead">Two serious flaws in PHP triggered an urgent patching effort in October 2026. Here is what the discovery does—and does not—mean for a small business website owner.</p>
+    <p class="article-meta">By Amazing Tembo &middot; Published 24 October 2026 &middot; 6 min read</p>
+  </div>
+</header>
+<div class="article-body">
+  <div class="container--narrow">
+    <article class="prose">
+<p class="note"><strong>Archived article.</strong> This explainer is time-sensitive: it was published on 24 October 2026 and may now be out of date. Check current advisories with your hosting provider.</p>
+<figure class="article-hero-art"><img loading="lazy" decoding="async" src="../../assets/img/insights/php-security.svg" alt="Original illustration of a shield and software code, representing security updates." width="1200" height="750"><figcaption>Illustration by Local Edge. It is not a screenshot of a breached system.</figcaption></figure>
+          <p><strong>Updated: 24 October 2026.</strong> This is a plain-language explainer, not a technical incident response guide. Security details can change as maintainers publish further advisories.</p>
+          <div class="fact--inline"><strong>The key point:</strong> PHP's maintainers released fixes on 21 October for two critical vulnerabilities that could permit unauthenticated remote code execution in affected PHP installations. Website owners using PHP should confirm that their host has applied the correct fix. The report is about serious vulnerabilities and emergency patching; it is not proof that every website was breached.</div>
+
+          <h2 id="what-happened">What happened?</h2>
+          <p>On 21 October 2026, the PHP project announced fixes for two critical vulnerabilities, <code>CVE-2026-109618</code> and <code>CVE-2026-109619</code>. The official advisory says the flaws could allow an attacker to execute code remotely without authentication in affected PHP installations. The project rated both issues as critical and urged users to update.</p>
+          <p>OpenAI reported that the vulnerabilities were found as part of a coordinated security effort involving researchers and security providers, with AI helping identify a flaw. The PHP maintainers led the fixes. The important lesson is not that AI alone is a security solution; it is that discovering a flaw only helps if maintainers, hosting providers and site operators can validate and deploy a fix.</p>
+          <p>The Associated Press reported an urgent patching response from governments and businesses. Reuters separately reported that South Africa's presidency temporarily took its website offline as a precaution, while officials said there was no indication of a security breach. That distinction matters: taking a site offline to patch it is not, by itself, evidence that it was hacked.</p>
+
+          <h2 id="who-affected">Who may be affected?</h2>
+          <p>The issue affects PHP installations that serve web requests. PHP runs on many websites and web applications, including common content-management platforms such as WordPress, Drupal and Joomla. But the specific risk depends on the PHP runtime and version installed by the site's hosting provider or server administrator.</p>
+          <p>The official PHP advisory lists patched releases <strong>8.5.12, 8.4.27, 8.3.36 and 8.2.35</strong>. PHP's version numbers and supported branches matter, so do not assume that installing a WordPress theme update or a plugin update automatically updated the server's PHP runtime.</p>
+          <div class="illus"><p class="illus-tag">A useful distinction</p><div class="ba"><div class="ba-col ba-before"><p class="ba-h">A PHP-powered site</p><p>May need a PHP runtime or hosting-package update. The owner should confirm the host has applied the relevant security fix.</p></div><div class="ba-col ba-after"><p class="ba-h">A static HTML site</p><p>Plain HTML, CSS and JavaScript files do not execute PHP on the web server. Other platform, account, dependency and configuration risks still exist.</p></div></div></div>
+          <p>For example, the current Local Edge site is a static HTML/CSS/JavaScript site served by Cloudflare Worker infrastructure, based on the files in this project. That does not make every part of a website or account immune to security problems; it means this particular PHP runtime advisory is not directly describing the site's page files.</p>
+
+          <h2 id="what-to-do">What should a small business owner do?</h2>
+          <p>Most business owners do not manage PHP directly. Your first move is to contact the hosting provider, web administrator or maintenance supplier, and ask a short, specific question.</p>
+          <blockquote>“Does my website run PHP? If so, have you confirmed that the affected PHP installation is patched for CVE-2026-109618 and CVE-2026-109619? Please confirm the runtime version or the vendor's fixed package.”</blockquote>
+          <p>If you manage the server yourself, follow the official PHP or operating-system vendor guidance. Back up the site and database first, apply the vendor-supported update, test critical pages and forms, and verify that the deployed runtime is the one you intended. Do not copy server configuration changes from a social media post without understanding the environment.</p>
+          <p>The PHP project also published additional guidance on 23 October for an unusual configuration related to session upload progress. That advisory is specific and technical; for most site owners, the appropriate route is to ask their host to confirm their exposure and mitigation rather than change server settings on their own.</p>
+
+          <h2 id="what-not-mean">What this does not mean</h2>
+          <ul>
+            <li>It does not mean every website was compromised.</li>
+            <li>It does not mean every website uses PHP.</li>
+            <li>It does not mean a site displaying a warning has definitely been breached.</li>
+            <li>It does not mean a web designer can guarantee security simply by changing a visual design.</li>
+          </ul>
+          <p>A website's appearance and the security of its underlying hosting stack are different things. Good website care includes clear ownership, supported software, timely updates, sensible account access, secure backups and a plan for handling problems.</p>
+
+          <h2 id="checklist">A practical checklist</h2>
+          <ul class="list-check">
+            <li>Know who controls your domain, hosting and website platform.</li>
+            <li>Ask your host which server-side software and PHP version your site uses, if any.</li>
+            <li>Confirm that critical security updates have been applied by the responsible administrator.</li>
+            <li>Keep the content-management system, themes, plugins and other dependencies updated.</li>
+            <li>Use unique passwords and multi-factor authentication for hosting and administrator accounts.</li>
+            <li>Keep backups and test that you can restore them.</li>
+            <li>Test contact forms, booking enquiries and other important paths after maintenance.</li>
+          </ul>
+          <p>For a small hospitality or service business, the practical goal is not to become a security engineer. It is to know who is responsible for maintenance, receive a clear answer when a serious vulnerability is announced, and make sure updates are not silently neglected.</p>
+          <p class="note"><strong>Do you know who maintains your website?</strong><br>Local Edge's website-care options cover agreed small updates and routine checks of important links and contact paths. They are not a substitute for specialist server security or incident response.</p>
+          <p class="btn-row"><a class="btn" href="../../services/growth-support/">See website care options</a> <a class="btn btn--ghost" href="../../contact/">Ask a question</a></p>
+
+          <h2 id="sources">Sources</h2>
+          <ol class="sources">
+            <li>PHP project, <a href="https://www.php.net/archive/2026.php#2026-10-21-5" target="_blank" rel="noopener noreferrer">Security advisory: Critical remote code execution vulnerabilities, update now</a> (21 October 2026), including the patched releases and follow-up notes.</li>
+            <li>OpenAI, <a href="https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/" target="_blank" rel="noopener noreferrer">Patch the Planet: global response coordination as agents uncover critical vulnerabilities</a> (21 October 2026).</li>
+            <li>Associated Press, <a href="https://apnews.com/article/php-websites-fbi-europe-vulnerability-a0af9576808a0963efca8df14d4b5183" target="_blank" rel="noopener noreferrer">Rush is on to patch a software vulnerability that could impact 70% of websites worldwide</a> (October 2026).</li>
+            <li>Reuters, <a href="https://www.reuters.com/world/africa/south-african-presidency-website-temporarily-offline-after-php-warning-2026-10-23/" target="_blank" rel="noopener noreferrer">South African presidency website temporarily offline after PHP warning</a> (23 October 2026).</li>
+          </ol>
+          <p class="fine">This article summarises public advisories for general awareness. It is not a substitute for guidance from your hosting provider, system administrator or a qualified security professional.</p>
+    </article>
+  </div>
+</div>
+<section class="section section--paper2" aria-labelledby="rel-title"><div class="container--narrow"><p class="label"><span class="dot"></span>Keep reading</p><h2 id="rel-title" class="h2-sm" style="margin:18px 0 20px">More for hospitality owners.</h2><div class="post-list"><a class="post-row" href="../../insights/does-your-lodge-need-a-website/"><p class="meta">Hospitality</p><h3>Does your lodge need a website? Five questions to ask first</h3><p>The honest answer is &ldquo;it depends&rdquo;. These five questions help you work out what, if anything, you should build, before you spend money.</p></a><a class="post-row" href="../../insights/make-enquiring-easier/"><p class="meta">Enquiries</p><h3>Five website improvements that can make it easier for customers to enquire</h3><p>A visitor tapping a button is not the same as your business receiving, answering and winning an enquiry. Here is what a website can improve, and what it cannot.</p></a></div></div></section>
+
+<section class="section cta-band on-ink" aria-labelledby="cta-title">
+  <img class="topo" src="../../assets/img/topo-paper.svg" alt="" width="1400" height="760" loading="lazy" decoding="async">
+  <div class="container cta-inner">
+    <div class="stack">
+      <p class="label"><span class="dot"></span>Start here</p>
+      <h2 id="cta-title">Start with a free snapshot of your <em class="mark">enquiry path.</em></h2>
+      <p class="lead" style="color:var(--on-ink-soft)">Send your business name and links. We'll reply with three things that may be costing you enquiries, and whether a full audit is worth it.</p>
+      <div class="btn-row" style="margin-top:28px">
+        <a class="btn btn--gold" href="../../contact/?offer=audit#enquiry">Request an enquiry audit <svg class="i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--paper" href="../../contact/?offer=snapshot#enquiry">Get a free snapshot</a>
+      </div>
+    </div>
+    <div class="cta-contacts">
+      <p class="label">Or talk to us directly</p>
+      <a href="https://wa.me/263784871124?text=Hello%20Local%20Edge%2C%20I%20would%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp +263 78 487 1124</a>
+      <a href="tel:+263784871124"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call +263 78 487 1124</a>
+      <a href="mailto:atlocaledge@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>atlocaledge@gmail.com</a>
+      <p class="small" style="margin-top:6px"><svg aria-hidden="true" style="display:inline;width:16px;height:16px;vertical-align:-3px;color:var(--gold)"><use href="#i-pin"/></svg> Kariba, Zimbabwe. Meetings in person by arrangement.</p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="site-footer on-ink">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../../assets/img/logo-horizontal.png" alt="Local Edge" width="120" height="26" loading="lazy">
+        <p>Customer growth for Kariba's lodges, houseboats, tour operators and other local businesses. Research first, then the fixes that matter.</p>
+      </div>
+      <nav aria-label="Services"><p class="foot-h">Services</p><ul class="foot-links" role="list"><li><a href="../../services/enquiry-audit/">Enquiry & booking audit</a></li><li><a href="../../services/digital-presence/">Digital presence & listings</a></li><li><a href="../../services/websites/">Website development</a></li><li><a href="../../services/outreach/">Lead generation & outreach</a></li><li><a href="../../services/groups-conferences/">Groups, conferences & opportunities</a></li><li><a href="../../services/growth-support/">Ongoing growth & support</a></li></ul></nav>
+      <nav aria-label="Company"><p class="foot-h">Local Edge</p><ul class="foot-links" role="list"><li><a href="../../hospitality/">Hospitality</a></li><li><a href="../../work/">Work</a></li><li><a href="../../insights/">Insights</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy/">Privacy</a></li></ul></nav>
+      <div><p class="foot-h">Talk to us</p><ul class="foot-links" role="list">
+        <li><a href="https://wa.me/263784871124?text=Hello%20Local%20Edge%2C%20I%20would%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">WhatsApp +263 78 487 1124</a></li>
+        <li><a href="tel:+263784871124">Call +263 78 487 1124</a></li>
+        <li><a href="mailto:atlocaledge@gmail.com">atlocaledge@gmail.com</a></li>
+        <li>Kariba, Zimbabwe</li>
+        <li><a href="https://www.facebook.com/profile.php?id=61580444944918" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/in/amazing-tembo-409262381" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom"><p>© <span data-year>2026</span> Local Edge, Kariba, Zimbabwe. Studio concepts are fictional and labelled as such.</p><p><a href="#top">Back to top</a></p></div>
+  </div>
+</footer>
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn--primary btn--sm" href="../../contact/?offer=audit#enquiry">Request an enquiry audit</a>
+  <a class="btn btn--wa btn--sm" href="https://wa.me/263784871124?text=Hello%20Local%20Edge%2C%20I%20would%20like%20to%20ask%20about%20an%20enquiry%20audit." target="_blank" rel="noopener" aria-label="WhatsApp Local Edge"><svg aria-hidden="true" width="22" height="22"><use href="#i-wa"/></svg></a>
+</nav>
+<script src="../../site-config.js?v=fb2147a5"></script>
+<script src="../../assets/js/site.js?v=2e8f70a3" defer></script>
+</body>
+</html>

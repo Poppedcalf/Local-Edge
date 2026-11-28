@@ -1,0 +1,107 @@
+<!--meta {
+ "path": "insights/php-security-update-2026/",
+ "title": "Critical PHP vulnerabilities: what small business website owners should know | Local Edge",
+ "description": "Two critical PHP vulnerabilities triggered an urgent patching effort in October 2026. What small business website owners should ask their hosting provider.",
+ "nav": "insights",
+ "crumbs": [
+  [
+   "Insights",
+   "insights/"
+  ],
+  [
+   "PHP security update, October 2026",
+   "insights/php-security-update-2026/"
+  ]
+ ],
+ "og": "assets/og/og-home.jpg",
+ "og_type": "article",
+ "schema": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Critical PHP vulnerabilities: what small business website owners should know",
+   "datePublished": "2026-10-24",
+   "dateModified": "2026-10-24",
+   "author": {
+    "@type": "Person",
+    "name": "Amazing Tembo"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Local Edge"
+   },
+   "mainEntityOfPage": "https://local-edge.localedge.workers.dev/insights/php-security-update-2026/"
+  }
+ ]
+} -->
+<div class="reading-bar" aria-hidden="true"></div>
+<header class="article-head">
+  <div class="container--narrow">
+    {{crumbs}}
+    <p class="label"><span class="dot"></span>Digital safety · Archive</p>
+    <h1>Critical PHP vulnerabilities: what small business website owners should know</h1>
+    <p class="lead">Two serious flaws in PHP triggered an urgent patching effort in October 2026. Here is what the discovery does—and does not—mean for a small business website owner.</p>
+    <p class="article-meta">By Amazing Tembo &middot; Published 24 October 2026 &middot; 6 min read</p>
+  </div>
+</header>
+<div class="article-body">
+  <div class="container--narrow">
+    <article class="prose">
+<p class="note"><strong>Archived article.</strong> This explainer is time-sensitive: it was published on 24 October 2026 and may now be out of date. Check current advisories with your hosting provider.</p>
+<figure class="article-hero-art"><img loading="lazy" decoding="async" src="{{R}}assets/img/insights/php-security.svg" alt="Original illustration of a shield and software code, representing security updates." width="1200" height="750"><figcaption>Illustration by Local Edge. It is not a screenshot of a breached system.</figcaption></figure>
+          <p><strong>Updated: 24 October 2026.</strong> This is a plain-language explainer, not a technical incident response guide. Security details can change as maintainers publish further advisories.</p>
+          <div class="fact--inline"><strong>The key point:</strong> PHP's maintainers released fixes on 21 October for two critical vulnerabilities that could permit unauthenticated remote code execution in affected PHP installations. Website owners using PHP should confirm that their host has applied the correct fix. The report is about serious vulnerabilities and emergency patching; it is not proof that every website was breached.</div>
+
+          <h2 id="what-happened">What happened?</h2>
+          <p>On 21 October 2026, the PHP project announced fixes for two critical vulnerabilities, <code>CVE-2026-109618</code> and <code>CVE-2026-109619</code>. The official advisory says the flaws could allow an attacker to execute code remotely without authentication in affected PHP installations. The project rated both issues as critical and urged users to update.</p>
+          <p>OpenAI reported that the vulnerabilities were found as part of a coordinated security effort involving researchers and security providers, with AI helping identify a flaw. The PHP maintainers led the fixes. The important lesson is not that AI alone is a security solution; it is that discovering a flaw only helps if maintainers, hosting providers and site operators can validate and deploy a fix.</p>
+          <p>The Associated Press reported an urgent patching response from governments and businesses. Reuters separately reported that South Africa's presidency temporarily took its website offline as a precaution, while officials said there was no indication of a security breach. That distinction matters: taking a site offline to patch it is not, by itself, evidence that it was hacked.</p>
+
+          <h2 id="who-affected">Who may be affected?</h2>
+          <p>The issue affects PHP installations that serve web requests. PHP runs on many websites and web applications, including common content-management platforms such as WordPress, Drupal and Joomla. But the specific risk depends on the PHP runtime and version installed by the site's hosting provider or server administrator.</p>
+          <p>The official PHP advisory lists patched releases <strong>8.5.12, 8.4.27, 8.3.36 and 8.2.35</strong>. PHP's version numbers and supported branches matter, so do not assume that installing a WordPress theme update or a plugin update automatically updated the server's PHP runtime.</p>
+          <div class="illus"><p class="illus-tag">A useful distinction</p><div class="ba"><div class="ba-col ba-before"><p class="ba-h">A PHP-powered site</p><p>May need a PHP runtime or hosting-package update. The owner should confirm the host has applied the relevant security fix.</p></div><div class="ba-col ba-after"><p class="ba-h">A static HTML site</p><p>Plain HTML, CSS and JavaScript files do not execute PHP on the web server. Other platform, account, dependency and configuration risks still exist.</p></div></div></div>
+          <p>For example, the current Local Edge site is a static HTML/CSS/JavaScript site served by Cloudflare Worker infrastructure, based on the files in this project. That does not make every part of a website or account immune to security problems; it means this particular PHP runtime advisory is not directly describing the site's page files.</p>
+
+          <h2 id="what-to-do">What should a small business owner do?</h2>
+          <p>Most business owners do not manage PHP directly. Your first move is to contact the hosting provider, web administrator or maintenance supplier, and ask a short, specific question.</p>
+          <blockquote>“Does my website run PHP? If so, have you confirmed that the affected PHP installation is patched for CVE-2026-109618 and CVE-2026-109619? Please confirm the runtime version or the vendor's fixed package.”</blockquote>
+          <p>If you manage the server yourself, follow the official PHP or operating-system vendor guidance. Back up the site and database first, apply the vendor-supported update, test critical pages and forms, and verify that the deployed runtime is the one you intended. Do not copy server configuration changes from a social media post without understanding the environment.</p>
+          <p>The PHP project also published additional guidance on 23 October for an unusual configuration related to session upload progress. That advisory is specific and technical; for most site owners, the appropriate route is to ask their host to confirm their exposure and mitigation rather than change server settings on their own.</p>
+
+          <h2 id="what-not-mean">What this does not mean</h2>
+          <ul>
+            <li>It does not mean every website was compromised.</li>
+            <li>It does not mean every website uses PHP.</li>
+            <li>It does not mean a site displaying a warning has definitely been breached.</li>
+            <li>It does not mean a web designer can guarantee security simply by changing a visual design.</li>
+          </ul>
+          <p>A website's appearance and the security of its underlying hosting stack are different things. Good website care includes clear ownership, supported software, timely updates, sensible account access, secure backups and a plan for handling problems.</p>
+
+          <h2 id="checklist">A practical checklist</h2>
+          <ul class="list-check">
+            <li>Know who controls your domain, hosting and website platform.</li>
+            <li>Ask your host which server-side software and PHP version your site uses, if any.</li>
+            <li>Confirm that critical security updates have been applied by the responsible administrator.</li>
+            <li>Keep the content-management system, themes, plugins and other dependencies updated.</li>
+            <li>Use unique passwords and multi-factor authentication for hosting and administrator accounts.</li>
+            <li>Keep backups and test that you can restore them.</li>
+            <li>Test contact forms, booking enquiries and other important paths after maintenance.</li>
+          </ul>
+          <p>For a small hospitality or service business, the practical goal is not to become a security engineer. It is to know who is responsible for maintenance, receive a clear answer when a serious vulnerability is announced, and make sure updates are not silently neglected.</p>
+          <p class="note"><strong>Do you know who maintains your website?</strong><br>Local Edge's website-care options cover agreed small updates and routine checks of important links and contact paths. They are not a substitute for specialist server security or incident response.</p>
+          <p class="btn-row"><a class="btn" href="{{R}}services/growth-support/">See website care options</a> <a class="btn btn--ghost" href="{{R}}contact/">Ask a question</a></p>
+
+          <h2 id="sources">Sources</h2>
+          <ol class="sources">
+            <li>PHP project, <a href="https://www.php.net/archive/2026.php#2026-10-21-5" target="_blank" rel="noopener noreferrer">Security advisory: Critical remote code execution vulnerabilities, update now</a> (21 October 2026), including the patched releases and follow-up notes.</li>
+            <li>OpenAI, <a href="https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/" target="_blank" rel="noopener noreferrer">Patch the Planet: global response coordination as agents uncover critical vulnerabilities</a> (21 October 2026).</li>
+            <li>Associated Press, <a href="https://apnews.com/article/php-websites-fbi-europe-vulnerability-a0af9576808a0963efca8df14d4b5183" target="_blank" rel="noopener noreferrer">Rush is on to patch a software vulnerability that could impact 70% of websites worldwide</a> (October 2026).</li>
+            <li>Reuters, <a href="https://www.reuters.com/world/africa/south-african-presidency-website-temporarily-offline-after-php-warning-2026-10-23/" target="_blank" rel="noopener noreferrer">South African presidency website temporarily offline after PHP warning</a> (23 October 2026).</li>
+          </ol>
+          <p class="fine">This article summarises public advisories for general awareness. It is not a substitute for guidance from your hosting provider, system administrator or a qualified security professional.</p>
+    </article>
+  </div>
+</div>
+{{include:related-php-security-update-2026.html}}
+{{include:cta-band.html}}
