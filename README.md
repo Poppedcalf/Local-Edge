@@ -36,14 +36,29 @@ _build/                         Optional page builder and page sources (never de
 
 **Turn on analytics (free, no cookies):** Cloudflare dashboard > Web Analytics > Add a site > JavaScript snippet. Paste only the token into `site-config.js` under `analytics.cloudflareToken`, and update the Cookies and analytics paragraph on the privacy page.
 
+## Studio concepts
+
+`studio/` holds five self-contained concept sites. They are not built by `_build/build.py`; edit their files directly.
+
+| Folder | Brand | What it demonstrates |
+|---|---|---|
+| `studio/estate/` | Vesperhill | Home finder for groups and a golden-hour clock |
+| `studio/outfitter/` | Tentwright | Camp builder that produces a kit, crew and truck manifest |
+| `studio/resort/` | Calcara | Conference planner that draws the room and builds a proposal |
+| `studio/guesthouse/` | Sandleaf | Local guide map with honest prices and directions |
+| `studio/voltedge/` | VoltEdge Energy | Backup-power calculator with every assumption shown |
+
+Every concept is fictional and shows a "Concept by Local Edge" bar. Each is `noindex`, its forms never send anything, and its artwork is original. Each folder has a `CREDITS.md` (fonts, licences, assumptions), which `.assetsignore` keeps off the public site. VoltEdge's calculator maths is in `studio/voltedge/assets/js/calc.js`, which has no DOM code so it can be unit-tested.
+
 ## Publishing
 
-All work happens on a branch and is previewed before it reaches `main`. Before publishing:
+All work happens on a branch and is previewed before it reaches `main`. The previous version (v7) is preserved in git history (commit `29733e9`) and stays on `main` until this branch is merged. Before publishing:
 
 1. Confirm in the Cloudflare dashboard how this site deploys (automatic from `main`, or manual upload). A push to `main` may publish immediately.
-2. Check the preview on a real phone: menu, WhatsApp button, self-check, enquiry form.
-3. After publishing, test one old address (for example `/services.html`) to confirm the redirect works.
+2. Check the preview on a real phone: menu, WhatsApp button, self-check, enquiry form, and one studio concept.
+3. After publishing, test two old addresses (for example `/services.html` and `/insight-php-security.html`) to confirm the redirects work.
 4. Retire the duplicate copy on GitHub Pages (repository Settings > Pages) so there is one production address.
+5. Optional and free: connect Formspree and Cloudflare Web Analytics (see above), test them, then update the contact and privacy wording.
 
 ## Rules that keep the site trustworthy
 
