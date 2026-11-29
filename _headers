@@ -14,5 +14,5 @@
   Cache-Control: public, max-age=604800
 /assets/og/*
   Cache-Control: public, max-age=604800
-/studio/*/assets/*
+/studio/:concept/assets/*
   Cache-Control: public, max-age=86400
