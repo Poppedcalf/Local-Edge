@@ -1,5 +1,9 @@
 """One-off migration of the four v7 articles into _build/pages/insights/ (kept for reference).
-Keeps every paragraph, figure and source; rewrites internal links and the old free-demo calls to action."""
+Keeps every paragraph, figure and source; rewrites internal links and the old free-demo calls to action.
+
+Already run. The v7 source files (insight-*.html) were removed from this branch after migration; they are
+preserved in git history (commit 29733e9, the last v7 version). The pages in _build/pages/insights/ are now
+the source of truth, so edit those, not this script. Re-running it would need the v7 files restored first."""
 import re, json
 from pathlib import Path
 

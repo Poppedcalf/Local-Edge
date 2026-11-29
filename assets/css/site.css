@@ -357,6 +357,14 @@ a.card:hover .card-meta svg { transform: translateX(4px); }
 .studio-card h3 { font-family: var(--serif); font-weight: 460; font-size: 1.55rem; letter-spacing: -.01em; }
 .studio-card p { color: var(--ink-soft); }
 .studio-card .meta { font: 500 .74rem/1.4 var(--mono); letter-spacing: .05em; color: var(--ink-soft); text-transform: uppercase; }
+/* Card as an article whose heading link covers the whole card (one clear link name per card) */
+.studio-card { position: relative; }
+.studio-card h3 a { color: inherit; text-decoration: none; }
+.studio-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius-lg); }
+.studio-card h3 a:focus-visible { outline: none; }
+.studio-card h3 a:focus-visible::after { outline: 3px solid var(--ink); outline-offset: 6px; }
+.studio-card:hover h3 a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.work-grid .studio-card h3 { font-size: clamp(1.55rem, 2.4vw, 2rem); }
 
 /* CTA band */
 .cta-band { position: relative; overflow: hidden; }
